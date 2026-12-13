@@ -1,0 +1,11 @@
+# Secrets et donnees personnelles : jamais sur GitHub
+Jona/spotify_jeton.bin
+Jona/profil.json
+Jona/memoire_du_jour.json
+Jona/memoire_du_jour.json.tmp
+Jona/phrases_recentes.json
+Jona/donnees_circuits.json
+Jona/*.log
+Jona/cache/
+__pycache__/
+*.pyc
